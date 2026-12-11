@@ -13,6 +13,9 @@ def multiply(a, b):
 def divide(a, b):
     return a / b
 
+def modulus(a, b):
+    return a % b
+
 
 print(add(10, 2))
 print(subtract(10, 2))
